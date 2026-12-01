@@ -297,7 +297,7 @@ footer .lbl{color:var(--gold);display:block;margin-top:14px}
 
 <script>
 {
-const SONG='Ye%20Tune%20Kya%20Kiya%20Jazz%20Soulful%20Acoustic%201.mp3',A=166,B=188;
+const SONG='Alfaaz%20Instrumental.mp3',A=13,B=94.4;
 const pre=fetch(SONG).then(r=>r.arrayBuffer());pre.catch(()=>{});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
